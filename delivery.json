@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:58:40Z",
+  "updated": "2026-12-01T10:29:11Z",
   "campaigns": {
     "882": {
       "name": "Netonnet SE – AON Februari",
@@ -759,25 +759,25 @@
       "products": {
         "Welcome Page": {
           "booked": 9004.85,
-          "delivered": 9385.07,
-          "pct": 104.2,
-          "impressions": 29101,
-          "clicks": 440,
+          "delivered": 9543.74,
+          "pct": 106.0,
+          "impressions": 29593,
+          "clicks": 448,
           "ctr": 1.51
         },
         "ROC": {
           "booked": 15145.46,
-          "delivered": 15193.52,
-          "pct": 100.3,
-          "impressions": 160608,
-          "clicks": 205,
+          "delivered": 15342.61,
+          "pct": 101.3,
+          "impressions": 162184,
+          "clicks": 208,
           "ctr": 0.13
         },
         "A.E": {
           "booked": 7504.62,
-          "delivered": 7652.29,
-          "pct": 102.0,
-          "impressions": 80891,
+          "delivered": 7683.98,
+          "pct": 102.4,
+          "impressions": 81226,
           "clicks": 167,
           "ctr": 0.21
         }
@@ -790,27 +790,27 @@
       "products": {
         "Welcome Page": {
           "booked": 9073.22,
-          "delivered": 0.0,
-          "pct": 0.0,
-          "impressions": 0,
-          "clicks": 0,
-          "ctr": 0.0
+          "delivered": 27.41,
+          "pct": 0.3,
+          "impressions": 85,
+          "clicks": 2,
+          "ctr": 2.35
         },
         "ROC": {
           "booked": 19792.02,
-          "delivered": 0.0,
-          "pct": 0.0,
-          "impressions": 0,
-          "clicks": 0,
-          "ctr": 0.0
+          "delivered": 46.07,
+          "pct": 0.2,
+          "impressions": 487,
+          "clicks": 1,
+          "ctr": 0.21
         },
         "A.E": {
           "booked": 10584.42,
-          "delivered": 0.0,
-          "pct": 0.0,
-          "impressions": 0,
-          "clicks": 0,
-          "ctr": 0.0
+          "delivered": 132.44,
+          "pct": 1.3,
+          "impressions": 1400,
+          "clicks": 4,
+          "ctr": 0.29
         }
       }
     }
