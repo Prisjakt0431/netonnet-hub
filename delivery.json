@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:42:04Z",
+  "updated": "2026-12-19T16:45:36Z",
   "campaigns": {
     "882": {
       "name": "Netonnet SE – AON Februari",
@@ -790,26 +790,26 @@
       "products": {
         "Welcome Page": {
           "booked": 9073.22,
-          "delivered": 6341.64,
-          "pct": 69.9,
-          "impressions": 19664,
-          "clicks": 288,
-          "ctr": 1.46
+          "delivered": 6430.01,
+          "pct": 70.9,
+          "impressions": 19938,
+          "clicks": 290,
+          "ctr": 1.45
         },
         "ROC": {
           "booked": 19792.02,
-          "delivered": 13043.83,
-          "pct": 65.9,
-          "impressions": 137884,
-          "clicks": 148,
+          "delivered": 13201.15,
+          "pct": 66.7,
+          "impressions": 139547,
+          "clicks": 152,
           "ctr": 0.11
         },
         "A.E": {
           "booked": 10584.42,
-          "delivered": 6677.81,
-          "pct": 63.1,
-          "impressions": 70590,
-          "clicks": 25,
+          "delivered": 6742.8,
+          "pct": 63.7,
+          "impressions": 71277,
+          "clicks": 26,
           "ctr": 0.04
         }
       }
